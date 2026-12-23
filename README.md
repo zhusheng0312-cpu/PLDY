@@ -5,6 +5,16 @@
 
 ---
 
+## 下载（Release v4.2）
+
+| # | 版本 | Release 里的文件（直接下载） | 仓库 `dist/` 里的同名文件 |
+|---|------|------------------------------|---------------------------|
+| ① | 合装版（源泉 + PLDY） | `PLDY-v4.2-bundle-yqarch-plus-pldy.exe` | `PLDY合装_源泉+批量打印.exe` |
+| ② | 单装版（只装 PLDY） | `PLDY-v4.2-pldy-only.exe` | `PLDY一键安装.exe` |
+| ③ | 手动包 | `PLDY-v4.2-manual-pack.zip` | `PLDY批量打印_分享版.zip` |
+
+Release 页面：<https://github.com/zhusheng0312-cpu/PLDY/releases/tag/v4.2>
+
 ## 三个版本，按需下载
 
 | # | 版本 | 文件（都在 `dist/`） | 大小 | 装给什么样的电脑 | 它做什么 |
